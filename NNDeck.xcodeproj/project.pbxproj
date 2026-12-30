@@ -1,0 +1,180 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+		DEC100000000000000000040 /* NNDeckKit */ = {isa = PBXBuildFile; productRef = DEC100000000000000000050; };
+		DEC100000000000000000041 /* NNDeckAgentCore */ = {isa = PBXBuildFile; productRef = DEC100000000000000000051; };
+		DEC100000000000000000042 /* NNDeckKit */ = {isa = PBXBuildFile; productRef = DEC100000000000000000052; };
+		DEC100000000000000000010 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "NN Deck.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DEC100000000000000000011 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "NNDeck.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DEC100000000000000000012 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "NNDeckUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DEC100000000000000000016 = {isa = PBXFileReference; lastKnownFileType = folder; path = Config; sourceTree = "<group>"; };
+		DEC100000000000000000013 /* MacAgent */ = {isa = PBXFileSystemSynchronizedRootGroup; path = MacAgent; sourceTree = "<group>"; };
+		DEC100000000000000000014 /* iPhone */ = {isa = PBXFileSystemSynchronizedRootGroup; path = iPhone; sourceTree = "<group>"; };
+		DEC100000000000000000015 /* iPhoneUITests */ = {isa = PBXFileSystemSynchronizedRootGroup; path = iPhoneUITests; sourceTree = "<group>"; };
+		DEC100000000000000000001 = {isa = PBXGroup; children = (DEC100000000000000000013, DEC100000000000000000014, DEC100000000000000000015, DEC100000000000000000016, DEC100000000000000000002, ); sourceTree = "<group>"; };
+		DEC100000000000000000002 /* Products */ = {isa = PBXGroup; children = (DEC100000000000000000010, DEC100000000000000000011, DEC100000000000000000012, ); name = Products; sourceTree = "<group>"; };
+		DEC100000000000000000200 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		DEC100000000000000000201 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (DEC100000000000000000040, DEC100000000000000000041, ); runOnlyForDeploymentPostprocessing = 0; };
+		DEC100000000000000000202 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		DEC100000000000000000020 /* NNDeckMac */ = {isa = PBXNativeTarget; buildConfigurationList = DEC100000000000000000062; buildPhases = (DEC100000000000000000200, DEC100000000000000000201, DEC100000000000000000202, ); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (DEC100000000000000000013, ); name = NNDeckMac; packageProductDependencies = (DEC100000000000000000050, DEC100000000000000000051, ); productName = NNDeckMac; productReference = DEC100000000000000000010; productType = "com.apple.product-type.application"; };
+		DEC100000000000000000060 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "NN Deck";
+				PRODUCT_BUNDLE_IDENTIFIER = com.duynhat.decklink.agent;
+				SDKROOT = macosx;
+				INFOPLIST_FILE = "Config/Mac-Info.plist";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks";
+				ENABLE_HARDENED_RUNTIME = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "NN Deck";
+			};
+			name = Debug;
+		};
+		DEC100000000000000000061 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "NN Deck";
+				PRODUCT_BUNDLE_IDENTIFIER = com.duynhat.decklink.agent;
+				SDKROOT = macosx;
+				INFOPLIST_FILE = "Config/Mac-Info.plist";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks";
+				ENABLE_HARDENED_RUNTIME = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "NN Deck";
+			};
+			name = Release;
+		};
+		DEC100000000000000000062 = {isa = XCConfigurationList; buildConfigurations = (DEC100000000000000000060, DEC100000000000000000061, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		DEC100000000000000000210 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		DEC100000000000000000211 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (DEC100000000000000000042, ); runOnlyForDeploymentPostprocessing = 0; };
+		DEC100000000000000000212 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		DEC100000000000000000021 /* NNDeck */ = {isa = PBXNativeTarget; buildConfigurationList = DEC100000000000000000065; buildPhases = (DEC100000000000000000210, DEC100000000000000000211, DEC100000000000000000212, ); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (DEC100000000000000000014, ); name = NNDeck; packageProductDependencies = (DEC100000000000000000052, ); productName = NNDeck; productReference = DEC100000000000000000011; productType = "com.apple.product-type.application"; };
+		DEC100000000000000000063 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = NNDeck;
+				PRODUCT_BUNDLE_IDENTIFIER = com.duynhat.decklink.phone;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				INFOPLIST_FILE = "Config/iPhone-Info.plist";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				TARGETED_DEVICE_FAMILY = "1";
+				INFOPLIST_KEY_CFBundleDisplayName = "NN Deck";
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+			};
+			name = Debug;
+		};
+		DEC100000000000000000064 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = NNDeck;
+				PRODUCT_BUNDLE_IDENTIFIER = com.duynhat.decklink.phone;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				INFOPLIST_FILE = "Config/iPhone-Info.plist";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				TARGETED_DEVICE_FAMILY = "1";
+				INFOPLIST_KEY_CFBundleDisplayName = "NN Deck";
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+			};
+			name = Release;
+		};
+		DEC100000000000000000065 = {isa = XCConfigurationList; buildConfigurations = (DEC100000000000000000063, DEC100000000000000000064, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		DEC100000000000000000220 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		DEC100000000000000000221 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		DEC100000000000000000222 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		DEC100000000000000000022 /* NNDeckUITests */ = {isa = PBXNativeTarget; buildConfigurationList = DEC100000000000000000068; buildPhases = (DEC100000000000000000220, DEC100000000000000000221, DEC100000000000000000222, ); buildRules = (); dependencies = (DEC100000000000000000080, ); fileSystemSynchronizedGroups = (DEC100000000000000000015, ); name = NNDeckUITests; packageProductDependencies = (); productName = NNDeckUITests; productReference = DEC100000000000000000012; productType = "com.apple.product-type.bundle.ui-testing"; };
+		DEC100000000000000000066 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.duynhat.decklink.uitests;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TEST_TARGET_NAME = NNDeck;
+				TARGETED_DEVICE_FAMILY = "1";
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks @loader_path/Frameworks";
+			};
+			name = Debug;
+		};
+		DEC100000000000000000067 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.duynhat.decklink.uitests;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TEST_TARGET_NAME = NNDeck;
+				TARGETED_DEVICE_FAMILY = "1";
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks @loader_path/Frameworks";
+			};
+			name = Release;
+		};
+		DEC100000000000000000068 = {isa = XCConfigurationList; buildConfigurations = (DEC100000000000000000066, DEC100000000000000000067, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		DEC100000000000000000080 = {isa = PBXTargetDependency; target = DEC100000000000000000021; targetProxy = DEC100000000000000000081; };
+		DEC100000000000000000081 = {isa = PBXContainerItemProxy; containerPortal = DEC100000000000000000000; proxyType = 1; remoteGlobalIDString = DEC100000000000000000021; remoteInfo = NNDeck; };
+		DEC100000000000000000070 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				SWIFT_VERSION = 5.0;
+				MARKETING_VERSION = 1.0.0;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				ONLY_ACTIVE_ARCH = YES;
+				ENABLE_TESTABILITY = YES;
+			};
+			name = Debug;
+		};
+		DEC100000000000000000071 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				SWIFT_VERSION = 5.0;
+				MARKETING_VERSION = 1.0.0;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DEC100000000000000000072 = {isa = XCConfigurationList; buildConfigurations = (DEC100000000000000000070, DEC100000000000000000071, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		DEC100000000000000000030 = {isa = XCLocalSwiftPackageReference; relativePath = Packages/NNDeckKit; };
+		DEC100000000000000000050 = {isa = XCSwiftPackageProductDependency; package = DEC100000000000000000030; productName = NNDeckKit; };
+		DEC100000000000000000051 = {isa = XCSwiftPackageProductDependency; package = DEC100000000000000000030; productName = NNDeckAgentCore; };
+		DEC100000000000000000052 = {isa = XCSwiftPackageProductDependency; package = DEC100000000000000000030; productName = NNDeckKit; };
+		DEC100000000000000000000 = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 2700; TargetAttributes = {DEC100000000000000000022 = {TestTargetID = DEC100000000000000000021; }; }; }; buildConfigurationList = DEC100000000000000000072; developmentRegion = vi; hasScannedForEncodings = 0; knownRegions = (vi, Base, ); mainGroup = DEC100000000000000000001; packageReferences = (DEC100000000000000000030, ); preferredProjectObjectVersion = 77; productRefGroup = DEC100000000000000000002; projectDirPath = ""; projectRoot = ""; targets = (DEC100000000000000000020, DEC100000000000000000021, DEC100000000000000000022, ); };
+	};
+	rootObject = DEC100000000000000000000;
+}

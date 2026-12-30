@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_decklink._tcp</string>
+	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>Nếu bạn bật nhận tay, camera trước chỉ xem có tay lại gần khi màn hình đang nghỉ, không lưu hình.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>NN Deck cần tìm và kết nối tới Mac của bạn trong cùng mạng Wi-Fi.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Dùng vị trí gần đúng để hiện thời tiết nơi bạn đang ở.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Dùng mic để chuyển lời bạn nói thành chữ trên Mac.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Dùng album Mục yêu thích để trình chiếu trên màn hình nghỉ.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Lời nói được chuyển thành chữ để gõ vào Mac. Nếu iPhone không tự nhận dạng được, Apple sẽ xử lý âm thanh.</string>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>LaunchBackground</string>
+	</dict>
+	<key>UIUserInterfaceStyle</key>
+	<string>Dark</string>
+</dict>
+</plist>
